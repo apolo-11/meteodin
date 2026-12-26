@@ -1,0 +1,559 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000014 /* MeteodinApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000001 /* MeteodinApp.swift */; };
+		000000000000000000000015 /* Dashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000002 /* Dashboard.swift */; };
+		000000000000000000000016 /* ForecastChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* ForecastChart.swift */; };
+		000000000000000000000017 /* ForecastModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000004 /* ForecastModel.swift */; };
+		000000000000000000000018 /* PlacesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000005 /* PlacesView.swift */; };
+		000000000000000000000019 /* Forecast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000006 /* Forecast.swift */; };
+		00000000000000000000001A /* WeatherSymbol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000007 /* WeatherSymbol.swift */; };
+		00000000000000000000001D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000A /* Assets.xcassets */; };
+		00000000000000000000001E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000009 /* PrivacyInfo.xcprivacy */; };
+		000000000000000000000020 /* MeteodinWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000B /* MeteodinWidget.swift */; };
+		000000000000000000000021 /* Forecast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000006 /* Forecast.swift */; };
+		000000000000000000000022 /* WeatherSymbol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000007 /* WeatherSymbol.swift */; };
+		000000000000000000000025 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000009 /* PrivacyInfo.xcprivacy */; };
+		000000000000000000000027 /* MeteodinWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000E /* MeteodinWidget.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		000000000000000000000039 /* RadarFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000037 /* RadarFeed.swift */; };
+		00000000000000000000003A /* RadarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000038 /* RadarView.swift */; };
+		00000000000000000000003E /* ForecastPlotStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000003B /* ForecastPlotStyle.swift */; };
+		00000000000000000000003F /* ForecastPlotStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000003B /* ForecastPlotStyle.swift */; };
+		000000000000000000000040 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000003C /* Localizable.xcstrings */; };
+		000000000000000000000041 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000003C /* Localizable.xcstrings */; };
+		000000000000000000000042 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000003D /* InfoPlist.xcstrings */; };
+		000000000000000000000044 /* PrivacyPolicyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000043 /* PrivacyPolicyView.swift */; };
+		000000000000000000000048 /* PrivacyPolicy.md in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000047 /* PrivacyPolicy.md */; };
+		00000000000000000000004A /* OutlookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000049 /* OutlookView.swift */; };
+		00000000000000000000004C /* Localities.tsv in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000004B /* Localities.tsv */; };
+		00000000000000000000004D /* Localities.tsv in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000004B /* Localities.tsv */; };
+		00000000000000000000004F /* WidgetForecastProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000004E /* WidgetForecastProvider.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		000000000000000000000035 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000034 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000032;
+			remoteInfo = MeteodinWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		000000000000000000000028 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				000000000000000000000027 /* MeteodinWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000001 /* MeteodinApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeteodinApp.swift; sourceTree = "<group>"; };
+		000000000000000000000002 /* Dashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dashboard.swift; sourceTree = "<group>"; };
+		000000000000000000000003 /* ForecastChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastChart.swift; sourceTree = "<group>"; };
+		000000000000000000000004 /* ForecastModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastModel.swift; sourceTree = "<group>"; };
+		000000000000000000000005 /* PlacesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlacesView.swift; sourceTree = "<group>"; };
+		000000000000000000000006 /* Forecast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Forecast.swift; sourceTree = "<group>"; };
+		000000000000000000000007 /* WeatherSymbol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherSymbol.swift; sourceTree = "<group>"; };
+		000000000000000000000008 /* Meteodin.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Meteodin.entitlements; sourceTree = "<group>"; };
+		000000000000000000000009 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		00000000000000000000000A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		00000000000000000000000B /* MeteodinWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeteodinWidget.swift; sourceTree = "<group>"; };
+		00000000000000000000000C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		00000000000000000000000D /* Meteodin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Meteodin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		00000000000000000000000E /* MeteodinWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = MeteodinWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000037 /* RadarFeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarFeed.swift; sourceTree = "<group>"; };
+		000000000000000000000038 /* RadarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarView.swift; sourceTree = "<group>"; };
+		00000000000000000000003B /* ForecastPlotStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastPlotStyle.swift; sourceTree = "<group>"; };
+		00000000000000000000003C /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		00000000000000000000003D /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		000000000000000000000043 /* PrivacyPolicyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyPolicyView.swift; sourceTree = "<group>"; };
+		000000000000000000000045 /* cs */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = cs; path = cs.lproj/PrivacyPolicy.md; sourceTree = "<group>"; };
+		000000000000000000000046 /* en */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = en; path = en.lproj/PrivacyPolicy.md; sourceTree = "<group>"; };
+		000000000000000000000049 /* OutlookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlookView.swift; sourceTree = "<group>"; };
+		00000000000000000000004B /* Localities.tsv */ = {isa = PBXFileReference; lastKnownFileType = text; path = Localities.tsv; sourceTree = "<group>"; };
+		00000000000000000000004E /* WidgetForecastProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetForecastProvider.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00000000000000000000001C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000024 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00000000000000000000000F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000D /* Meteodin.app */,
+				00000000000000000000000E /* MeteodinWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000010 /* Meteodin */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* MeteodinApp.swift */,
+				000000000000000000000002 /* Dashboard.swift */,
+				000000000000000000000003 /* ForecastChart.swift */,
+				000000000000000000000004 /* ForecastModel.swift */,
+				000000000000000000000005 /* PlacesView.swift */,
+				00000000000000000000000A /* Assets.xcassets */,
+				000000000000000000000037 /* RadarFeed.swift */,
+				000000000000000000000038 /* RadarView.swift */,
+				00000000000000000000003D /* InfoPlist.xcstrings */,
+				000000000000000000000043 /* PrivacyPolicyView.swift */,
+				000000000000000000000049 /* OutlookView.swift */,
+				00000000000000000000004B /* Localities.tsv */,
+				000000000000000000000047 /* PrivacyPolicy.md */,
+			);
+			path = Meteodin;
+			sourceTree = "<group>";
+		};
+		000000000000000000000011 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000006 /* Forecast.swift */,
+				000000000000000000000007 /* WeatherSymbol.swift */,
+				000000000000000000000008 /* Meteodin.entitlements */,
+				000000000000000000000009 /* PrivacyInfo.xcprivacy */,
+				00000000000000000000003B /* ForecastPlotStyle.swift */,
+				00000000000000000000003C /* Localizable.xcstrings */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		000000000000000000000012 /* MeteodinWidget */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000B /* MeteodinWidget.swift */,
+				00000000000000000000004E /* WidgetForecastProvider.swift */,
+				00000000000000000000000C /* Info.plist */,
+			);
+			path = MeteodinWidget;
+			sourceTree = "<group>";
+		};
+		000000000000000000000013 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000010 /* Meteodin */,
+				000000000000000000000011 /* Shared */,
+				000000000000000000000012 /* MeteodinWidget */,
+				00000000000000000000000F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000032 /* MeteodinWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000031 /* Build configuration list for PBXNativeTarget "MeteodinWidget" */;
+			buildPhases = (
+				000000000000000000000023 /* Sources */,
+				000000000000000000000024 /* Frameworks */,
+				000000000000000000000026 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MeteodinWidget;
+			productName = MeteodinWidget;
+			productReference = 00000000000000000000000E /* MeteodinWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		000000000000000000000033 /* Meteodin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000002E /* Build configuration list for PBXNativeTarget "Meteodin" */;
+			buildPhases = (
+				00000000000000000000001B /* Sources */,
+				00000000000000000000001C /* Frameworks */,
+				00000000000000000000001F /* Resources */,
+				000000000000000000000028 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000036 /* PBXTargetDependency */,
+			);
+			name = Meteodin;
+			productName = Meteodin;
+			productReference = 00000000000000000000000D /* Meteodin.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000034 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					000000000000000000000032 = {
+						CreatedOnToolsVersion = 16.0;
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+						};
+					};
+					000000000000000000000033 = {
+						CreatedOnToolsVersion = 16.0;
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 00000000000000000000002B /* Build configuration list for PBXProject "Meteodin" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = cs;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				cs,
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000013;
+			productRefGroup = 00000000000000000000000F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000033 /* Meteodin */,
+				000000000000000000000032 /* MeteodinWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00000000000000000000001F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000001D /* Assets.xcassets in Resources */,
+				00000000000000000000001E /* PrivacyInfo.xcprivacy in Resources */,
+				000000000000000000000040 /* Localizable.xcstrings in Resources */,
+				000000000000000000000042 /* InfoPlist.xcstrings in Resources */,
+				000000000000000000000048 /* PrivacyPolicy.md in Resources */,
+				00000000000000000000004C /* Localities.tsv in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000026 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000025 /* PrivacyInfo.xcprivacy in Resources */,
+				000000000000000000000041 /* Localizable.xcstrings in Resources */,
+				00000000000000000000004D /* Localities.tsv in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00000000000000000000001B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000014 /* MeteodinApp.swift in Sources */,
+				000000000000000000000015 /* Dashboard.swift in Sources */,
+				000000000000000000000016 /* ForecastChart.swift in Sources */,
+				000000000000000000000017 /* ForecastModel.swift in Sources */,
+				000000000000000000000018 /* PlacesView.swift in Sources */,
+				000000000000000000000019 /* Forecast.swift in Sources */,
+				00000000000000000000001A /* WeatherSymbol.swift in Sources */,
+				000000000000000000000039 /* RadarFeed.swift in Sources */,
+				00000000000000000000003A /* RadarView.swift in Sources */,
+				000000000000000000000044 /* PrivacyPolicyView.swift in Sources */,
+				00000000000000000000004A /* OutlookView.swift in Sources */,
+				00000000000000000000003E /* ForecastPlotStyle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000023 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000020 /* MeteodinWidget.swift in Sources */,
+				00000000000000000000004F /* WidgetForecastProvider.swift in Sources */,
+				000000000000000000000021 /* Forecast.swift in Sources */,
+				000000000000000000000022 /* WeatherSymbol.swift in Sources */,
+				00000000000000000000003F /* ForecastPlotStyle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		000000000000000000000036 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000032 /* MeteodinWidget */;
+			targetProxy = 000000000000000000000035 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		000000000000000000000047 /* PrivacyPolicy.md */ = {
+			isa = PBXVariantGroup;
+			children = (
+				000000000000000000000045 /* cs */,
+				000000000000000000000046 /* en */,
+			);
+			name = PrivacyPolicy.md;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000029 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = cs;
+				DEVELOPMENT_TEAM = L4Q324FR72;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		00000000000000000000002A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = cs;
+				DEVELOPMENT_TEAM = L4Q324FR72;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		00000000000000000000002C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Shared/Meteodin.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Meteodin;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Meteodin použije vaši polohu k určení obce a načtení místní předpovědi od Open-Meteo. Použití polohy ve widgetu můžete povolit zvlášť. Místo můžete vybrat i ručně.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.apolo.meteodin;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		00000000000000000000002D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Shared/Meteodin.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Meteodin;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Meteodin použije vaši polohu k určení obce a načtení místní předpovědi od Open-Meteo. Použití polohy ve widgetu můžete povolit zvlášť. Místo můžete vybrat i ručně.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.apolo.meteodin;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		00000000000000000000002F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Shared/Meteodin.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MeteodinWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Meteodin;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.apolo.meteodin.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		000000000000000000000030 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = Shared/Meteodin.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MeteodinWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Meteodin;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.apolo.meteodin.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000002B /* Build configuration list for PBXProject "Meteodin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000029 /* Debug */,
+				00000000000000000000002A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000002E /* Build configuration list for PBXNativeTarget "Meteodin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000002C /* Debug */,
+				00000000000000000000002D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000031 /* Build configuration list for PBXNativeTarget "MeteodinWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000002F /* Debug */,
+				000000000000000000000030 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000034 /* Project object */;
+}

@@ -1,0 +1,47 @@
+{
+  "sourceLanguage" : "cs",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "comment" : "Bundle display name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Meteodin"
+          }
+        }
+      }
+    },
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Meteogram"
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meteodin použije vaši polohu k určení obce a načtení místní předpovědi od Open-Meteo. Použití polohy ve widgetu můžete povolit zvlášť. Místo můžete vybrat i ručně."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meteodin uses your location to find your town and load the local forecast from Open-Meteo. You can also allow location access in the widget or choose a place manually."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
